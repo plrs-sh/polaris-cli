@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "version": "0.1.10",
+  "commit": "8149b7b2dc668f0520f79d81ac651c4d2b9e48f4",
+  "published_at": "2027-01-02T15:44:06.000Z",
+  "assets": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "url": "https://github.com/plrs-sh/polaris-cli/releases/download/v0.1.10/polaris_darwin_amd64.tar.gz",
+      "sha256": "440950ca43a5ef65577895383a2c00378c6ff0ee424b4c8c272f0a3e1cdb3cff"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "url": "https://github.com/plrs-sh/polaris-cli/releases/download/v0.1.10/polaris_darwin_arm64.tar.gz",
+      "sha256": "4b95418631d45da5f59a59d4685a19d1acc09c39c461a5f3be72d92aef76d404"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "url": "https://github.com/plrs-sh/polaris-cli/releases/download/v0.1.10/polaris_linux_amd64.tar.gz",
+      "sha256": "5f986d412caaadf8256271d2afcdc7f6953ff98ae92bf2940e4d46e353f048c1"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "url": "https://github.com/plrs-sh/polaris-cli/releases/download/v0.1.10/polaris_linux_arm64.tar.gz",
+      "sha256": "405febf7846cc093d1b74595d0bbf64c9dda4f9111ed3aad7814e9f1c9abe0f3"
+    }
+  ]
+}
